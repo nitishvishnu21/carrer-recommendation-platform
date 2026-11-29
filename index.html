@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PathPilot AI | Career Guidance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">✦ PathPilot <span>AI</span></div>
+
+        <p class="menu-title">WORKSPACE</p>
+
+        <nav>
+            <button class="nav-link active" data-page="dashboard">▦ Dashboard</button>
+            <button class="nav-link" data-page="recommend">✧ Career Recommendation</button>
+            <button class="nav-link" data-page="skills">◈ Skill Gap Analysis</button>
+            <button class="nav-link" data-page="roadmap">⌁ Learning Roadmap</button>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="side-note">
+                <h4>✦ Your future starts here</h4>
+                <p>Learn new skills. Discover opportunities. Build your career.</p>
+            </div>
+            <div class="user">
+                <div class="avatar">S</div>
+                <div>
+                    <strong>Student</strong>
+                    <small>Personal Workspace</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <p class="subtitle">YOUR CAREER COMPASS</p>
+                <h3 id="pageTitle">Dashboard</h3>
+            </div>
+            <div class="user-status">● Your workspace</div>
+        </header>
+
+        <!-- Dashboard -->
+        <section id="dashboard" class="page active">
+
+            <div class="hero">
+                <div>
+                    <span class="hero-label">✦ YOUR PERSONAL CAREER GUIDE</span>
+                    <h1>Build a career that<br><span>fits your potential.</span></h1>
+                    <p>
+                        Discover careers that match your interests,
+                        understand your skill gaps and follow a
+                        personalized learning journey.
+                    </p>
+                    <button class="primary-btn" data-go="recommend">
+                        Explore My Career →
+                    </button>
+                </div>
+                <div class="hero-art">✧</div>
+            </div>
+
+            <div class="section-title">
+                <div>
+                    <p class="subtitle">OVERVIEW</p>
+                    <h2>Your Progress</h2>
+                </div>
+                <small>Saved automatically</small>
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <p>Selected Career</p>
+                    <h2 id="dashCareer">Not selected</h2>
+                    <small>Your career direction</small>
+                </div>
+
+                <div class="stat-card">
+                    <p>Skill Match</p>
+                    <h2 id="dashMatch">0%</h2>
+                    <small>Current skill compatibility</small>
+                </div>
+
+                <div class="stat-card">
+                    <p>Roadmap Progress</p>
+                    <h2 id="dashProgress">0%</h2>
+                    <small id="dashTasks">0 tasks completed</small>
+                </div>
+
+            </div>
+
+            <div class="dashboard-grid">
+
+                <div class="card">
+                    <h3>Recommended Career</h3>
+                    <div id="dashCareerCard" class="empty">
+                        <div class="empty-icon">✧</div>
+                        <h4>Your career journey awaits!</h4>
+                        <p>Complete your profile to discover suitable careers.</p>
+                        <button class="primary-btn" data-go="recommend">
+                            Get Started
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Learning Progress</h3>
+                    <div id="dashRoadmap" class="empty">
+                        <div class="empty-icon">⌁</div>
+                        <h4>No roadmap yet</h4>
+                        <p>Select a career to create your learning roadmap.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Career Recommendation -->
+        <section id="recommend" class="page">
+
+            <div class="page-heading">
+                <p class="subtitle">FEATURE 01 · CAREER DISCOVERY</p>
+                <h1>Find Your <span>Career Direction.</span></h1>
+                <p>Tell us about yourself to discover suitable technology careers.</p>
+            </div>
+
+            <div class="form-results">
+
+                <div class="card">
+                    <h3>About You</h3>
+
+                    <form id="profileForm">
+
+                        <label>Education</label>
+                        <select id="education" required>
+                            <option value="">Select education</option>
+                            <option>High School</option>
+                            <option>Diploma</option>
+                            <option>Undergraduate</option>
+                            <option>Postgraduate</option>
+                            <option>Graduate / Working</option>
+                        </select>
+
+                        <label>Interests</label>
+                        <div class="interest-grid">
+                            <label class="interest"><input type="checkbox" value="coding"> Coding</label>
+                            <label class="interest"><input type="checkbox" value="design"> UI / Design</label>
+                            <label class="interest"><input type="checkbox" value="data"> Data Analysis</label>
+                            <label class="interest"><input type="checkbox" value="security"> Cybersecurity</label>
+                            <label class="interest"><input type="checkbox" value="ai"> Artificial Intelligence</label>
+                            <label class="interest"><input type="checkbox" value="hardware"> Hardware / IoT</label>
+                        </div>
+
+                        <label>Existing Skills</label>
+                        <input type="text" id="skillsInput"
+                            placeholder="Example: HTML, CSS, Python, Java">
+
+                        <small class="hint">Separate your skills using commas.</small>
+
+                        <label>Experience Level</label>
+                        <select id="experience" required>
+                            <option value="">Select experience</option>
+                            <option value="beginner">Beginner</option>
+                            <option value="some">Some Experience</option>
+                            <option value="intermediate">Intermediate</option>
+                        </select>
+
+                        <button type="submit" class="primary-btn full">
+                            Find My Top 3 Careers →
+                        </button>
+
+                        <p id="formError" class="error"></p>
+
+                    </form>
+                </div>
+
+                <div>
+                    <div id="recommendPlaceholder" class="card empty">
+                        <div class="empty-icon">✧</div>
+                        <h3>Your recommendations appear here</h3>
+                        <p>Complete your profile to discover your career matches.</p>
+                    </div>
+
+                    <div id="recommendResults"></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skill Gap Analysis -->
+        <section id="skills" class="page">
+
+            <div class="page-heading">
+                <p class="subtitle">FEATURE 02 · SKILL GAP ANALYSIS</p>
+                <h1>Understand Your <span>Skill Gaps.</span></h1>
+                <p>Discover your strengths and identify the skills you need to improve.</p>
+            </div>
+
+            <div class="card">
+                <h3>Select Your Career</h3>
+                <select id="skillCareerSelect">
+                    <option value="">Generate recommendations first</option>
+                </select>
+
+                <div id="skillAnalysis" class="empty">
+                    <div class="empty-icon">◈</div>
+                    <h4>Your skill analysis will appear here</h4>
+                    <p>Choose a career to compare your existing skills.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Learning Roadmap -->
+        <section id="roadmap" class="page">
+
+            <div class="page-heading">
+                <p class="subtitle">FEATURE 03 · PERSONALIZED LEARNING</p>
+                <h1>Your Learning <span>Roadmap.</span></h1>
+                <p>Follow a practical six-week learning plan to move towards your career goal.</p>
+            </div>
+
+            <div class="card roadmap-header">
+                <div>
+                    <h3>Your Learning Journey</h3>
+                    <p id="roadmapCareerLabel">Select a career to generate your roadmap.</p>
+                </div>
+                <div class="roadmap-percent" id="roadmapPercent">0%</div>
+            </div>
+
+            <div id="roadmapContent">
+                <div class="card empty">
+                    <div class="empty-icon">⌁</div>
+                    <h3>Your roadmap is waiting!</h3>
+                    <p>Generate your career recommendations first.</p>
+                    <button class="primary-btn" data-go="recommend">Explore Careers</button>
+                </div>
+            </div>
+
+        </section>
+
+        <footer>PathPilot AI · Your journey starts with one step.</footer>
+
+    </main>
+</div>
+
+<script src="server.js"></script>
+</body>
+</html>
