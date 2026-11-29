@@ -90,6 +90,8 @@ No backend installation or database configuration is required.
 
 The main objective of PathPilot AI is to simplify career exploration for students by providing career suggestions, skill gap identification, and a structured learning roadmap in one platform.
 
+AI tool used chatgpt and claude
+
 ## 👩‍💻 Developed By
 
 **PathPilot AI – Career Guidance Platform**
